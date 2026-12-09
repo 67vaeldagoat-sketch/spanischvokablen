@@ -1,0 +1,947 @@
+[
+  {
+    "es": "caminar",
+    "de": "gehen; wandern",
+    "topic": "stadt"
+  },
+  {
+    "es": "Santiago de Compostela",
+    "de": "Santiago de Compostela",
+    "topic": "stadt"
+  },
+  {
+    "es": "la catedral",
+    "de": "die Kathedrale",
+    "topic": "stadt"
+  },
+  {
+    "es": "el/la peregrino/-a",
+    "de": "der/die Pilger/in",
+    "topic": "stadt"
+  },
+  {
+    "es": "el rey / la reina",
+    "de": "der König / die Königin",
+    "topic": "stadt"
+  },
+  {
+    "es": "el Congreso",
+    "de": "das spanische Abgeordnetenhaus",
+    "topic": "stadt"
+  },
+  {
+    "es": "el/la diputado/-a",
+    "de": "der/die Abgeordnete",
+    "topic": "stadt"
+  },
+  {
+    "es": "tomar una decisión",
+    "de": "eine Entscheidung treffen",
+    "topic": "stadt"
+  },
+  {
+    "es": "la decisión",
+    "de": "die Entscheidung",
+    "topic": "stadt"
+  },
+  {
+    "es": "político/-a",
+    "de": "politisch",
+    "topic": "stadt"
+  },
+  {
+    "es": "el norte",
+    "de": "der Norden",
+    "topic": "stadt"
+  },
+  {
+    "es": "el noroeste",
+    "de": "der Nordwesten",
+    "topic": "stadt"
+  },
+  {
+    "es": "el noreste",
+    "de": "der Nordosten",
+    "topic": "stadt"
+  },
+  {
+    "es": "el oeste",
+    "de": "der Westen",
+    "topic": "stadt"
+  },
+  {
+    "es": "el este",
+    "de": "der Osten",
+    "topic": "stadt"
+  },
+  {
+    "es": "el suroeste",
+    "de": "der Südwesten",
+    "topic": "stadt"
+  },
+  {
+    "es": "el sur",
+    "de": "der Süden",
+    "topic": "stadt"
+  },
+  {
+    "es": "el Teide",
+    "de": "der Teide",
+    "topic": "stadt"
+  },
+  {
+    "es": "Tenerife",
+    "de": "Teneriffa",
+    "topic": "stadt"
+  },
+  {
+    "es": "las Islas Canarias",
+    "de": "die Kanarischen Inseln",
+    "topic": "stadt"
+  },
+  {
+    "es": "la época",
+    "de": "die Zeit; die Epoche",
+    "topic": "stadt"
+  },
+  {
+    "es": "lavar algo",
+    "de": "etwas waschen",
+    "topic": "haushalt"
+  },
+  {
+    "es": "trabajar",
+    "de": "arbeiten",
+    "topic": "haushalt"
+  },
+  {
+    "es": "el trabajo",
+    "de": "die Arbeit",
+    "topic": "haushalt"
+  },
+  {
+    "es": "uno/-a",
+    "de": "eine/r; eins",
+    "topic": "stadt"
+  },
+  {
+    "es": "encontrarse con alguien",
+    "de": "sich mit jemandem treffen",
+    "topic": "alltag"
+  },
+  {
+    "es": "el idioma",
+    "de": "die Sprache",
+    "topic": "stadt"
+  },
+  {
+    "es": "divertirse",
+    "de": "Spaß haben; sich amüsieren",
+    "topic": "alltag"
+  },
+  {
+    "es": "hoy en día",
+    "de": "heutzutage",
+    "topic": "stadt"
+  },
+  {
+    "es": "estar limpio/-a",
+    "de": "sauber sein",
+    "topic": "haushalt"
+  },
+  {
+    "es": "además de",
+    "de": "neben; außer",
+    "topic": "alltag"
+  },
+  {
+    "es": "diferente (a algo)",
+    "de": "anders (als etwas)",
+    "topic": "stadt"
+  },
+  {
+    "es": "la palabra",
+    "de": "das Wort",
+    "topic": "medien"
+  },
+  {
+    "es": "tradicional",
+    "de": "traditionell",
+    "topic": "stadt"
+  },
+  {
+    "es": "por lo menos",
+    "de": "mindestens; zumindest",
+    "topic": "alltag"
+  },
+  {
+    "es": "el desierto",
+    "de": "die Wüste",
+    "topic": "stadt"
+  },
+  {
+    "es": "la estrella",
+    "de": "der Stern; der Star",
+    "topic": "medien"
+  },
+  {
+    "es": "el kilómetro cuadrado",
+    "de": "der Quadratkilometer",
+    "topic": "stadt"
+  },
+  {
+    "es": "pobre",
+    "de": "arm",
+    "topic": "stadt"
+  },
+  {
+    "es": "producir algo",
+    "de": "etwas produzieren",
+    "topic": "alltag"
+  },
+  {
+    "es": "el producto",
+    "de": "das Produkt",
+    "topic": "alltag"
+  },
+  {
+    "es": "ganar dinero",
+    "de": "Geld verdienen",
+    "topic": "alltag"
+  },
+  {
+    "es": "la tonelada",
+    "de": "die Tonne",
+    "topic": "stadt"
+  },
+  {
+    "es": "el/la guía turístico/-a",
+    "de": "der/die Reiseführer/in",
+    "topic": "reise"
+  },
+  {
+    "es": "el/la turista",
+    "de": "der/die Tourist/in",
+    "topic": "reise"
+  },
+  {
+    "es": "existir",
+    "de": "existieren",
+    "topic": "alltag"
+  },
+  {
+    "es": "el Museo Guggenheim",
+    "de": "das Guggenheim-Museum",
+    "topic": "stadt"
+  },
+  {
+    "es": "prácticamente",
+    "de": "praktisch; im Grunde",
+    "topic": "alltag"
+  },
+  {
+    "es": "el/la español/a",
+    "de": "der/die Spanier/in",
+    "topic": "stadt"
+  },
+  {
+    "es": "joven",
+    "de": "jung",
+    "topic": "alltag"
+  },
+  {
+    "es": "estar prohibido/-a",
+    "de": "verboten sein",
+    "topic": "alltag"
+  },
+  {
+    "es": "antes",
+    "de": "früher; vorher",
+    "topic": "alltag"
+  },
+  {
+    "es": "actualmente",
+    "de": "heutzutage; derzeit",
+    "topic": "alltag"
+  },
+  {
+    "es": "el alquiler",
+    "de": "die Miete",
+    "topic": "alltag"
+  },
+  {
+    "es": "según",
+    "de": "laut; nach Meinung von",
+    "topic": "alltag"
+  },
+  {
+    "es": "el bar",
+    "de": "die Bar; die Kneipe",
+    "topic": "alltag"
+  },
+  {
+    "es": "los mayores",
+    "de": "die Älteren; die Erwachsenen",
+    "topic": "alltag"
+  },
+  {
+    "es": "mientras",
+    "de": "während",
+    "topic": "alltag"
+  },
+  {
+    "es": "echar algo",
+    "de": "etwas werfen",
+    "topic": "alltag"
+  },
+  {
+    "es": "el vistazo",
+    "de": "der (flüchtige) Blick",
+    "topic": "alltag"
+  },
+  {
+    "es": "el/la único/-a",
+    "de": "der/die einzige",
+    "topic": "alltag"
+  },
+  {
+    "es": "lo único",
+    "de": "das Einzige",
+    "topic": "alltag"
+  },
+  {
+    "es": "positivo/-a",
+    "de": "positiv; gut",
+    "topic": "alltag"
+  },
+  {
+    "es": "Asteasu",
+    "de": "Asteasu (Dorf im Baskenland)",
+    "topic": "stadt"
+  },
+  {
+    "es": "acabar de + infinitivo",
+    "de": "gerade etwas getan haben",
+    "topic": "alltag"
+  },
+  {
+    "es": "responder algo a alguien",
+    "de": "jemandem etwas antworten",
+    "topic": "alltag"
+  },
+  {
+    "es": "la razón",
+    "de": "der Grund",
+    "topic": "alltag"
+  },
+  {
+    "es": "la mudanza",
+    "de": "der Umzug",
+    "topic": "alltag"
+  },
+  {
+    "es": "el sitio",
+    "de": "der Platz; der Ort",
+    "topic": "stadt"
+  },
+  {
+    "es": "tan + adjetivo",
+    "de": "so + Adjektiv",
+    "topic": "alltag"
+  },
+  {
+    "es": "la libertad",
+    "de": "die Freiheit",
+    "topic": "alltag"
+  },
+  {
+    "es": "el cotilleo",
+    "de": "der Tratsch",
+    "topic": "alltag"
+  },
+  {
+    "es": "comentar algo",
+    "de": "etwas kommentieren",
+    "topic": "alltag"
+  },
+  {
+    "es": "ser cierto/-a",
+    "de": "stimmen; sicher sein",
+    "topic": "alltag"
+  },
+  {
+    "es": "el infierno",
+    "de": "die Hölle",
+    "topic": "alltag"
+  },
+  {
+    "es": "la bronca",
+    "de": "der Ärger; der Streit",
+    "topic": "alltag"
+  },
+  {
+    "es": "molar",
+    "de": "cool sein",
+    "topic": "alltag"
+  },
+  {
+    "es": "la tecnología",
+    "de": "die Technologie",
+    "topic": "alltag"
+  },
+  {
+    "es": "quedar",
+    "de": "übrig sein; bleiben",
+    "topic": "alltag"
+  },
+  {
+    "es": "ya",
+    "de": "sofort; schon",
+    "topic": "alltag"
+  },
+  {
+    "es": "RENFE",
+    "de": "spanische Eisenbahngesellschaft",
+    "topic": "reise"
+  },
+  {
+    "es": "cómodo/-a",
+    "de": "bequem",
+    "topic": "reise"
+  },
+  {
+    "es": "la inscripción",
+    "de": "die Anmeldung",
+    "topic": "reise"
+  },
+  {
+    "es": "la red de metro",
+    "de": "das U-Bahn-Netz",
+    "topic": "reise"
+  },
+  {
+    "es": "el aeropuerto",
+    "de": "der Flughafen",
+    "topic": "reise"
+  },
+  {
+    "es": "la línea",
+    "de": "die Linie (Bus/Metro)",
+    "topic": "reise"
+  },
+  {
+    "es": "en dirección a",
+    "de": "in Richtung",
+    "topic": "reise"
+  },
+  {
+    "es": "la dirección",
+    "de": "die Richtung",
+    "topic": "reise"
+  },
+  {
+    "es": "cambiar (a)",
+    "de": "umsteigen (in)",
+    "topic": "reise"
+  },
+  {
+    "es": "bajarse de algo",
+    "de": "aus etwas aussteigen",
+    "topic": "reise"
+  },
+  {
+    "es": "depender de algo/alguien",
+    "de": "von etwas/jemandem abhängen",
+    "topic": "alltag"
+  },
+  {
+    "es": "el avión",
+    "de": "das Flugzeug",
+    "topic": "reise"
+  },
+  {
+    "es": "recargar algo",
+    "de": "etwas aufladen",
+    "topic": "alltag"
+  },
+  {
+    "es": "la tarjeta de transporte público",
+    "de": "die Karte für öffentliche Verkehrsmittel",
+    "topic": "reise"
+  },
+  {
+    "es": "el transporte público",
+    "de": "die öffentlichen Verkehrsmittel",
+    "topic": "reise"
+  },
+  {
+    "es": "funcionar",
+    "de": "funktionieren",
+    "topic": "alltag"
+  },
+  {
+    "es": "la moneda",
+    "de": "die Münze",
+    "topic": "reise"
+  },
+  {
+    "es": "subirse a algo",
+    "de": "in etwas einsteigen",
+    "topic": "reise"
+  },
+  {
+    "es": "el taxi",
+    "de": "das Taxi",
+    "topic": "reise"
+  },
+  {
+    "es": "quedar con alguien",
+    "de": "sich mit jemandem treffen",
+    "topic": "alltag"
+  },
+  {
+    "es": "el/la adulto/-a",
+    "de": "der/die Erwachsene",
+    "topic": "alltag"
+  },
+  {
+    "es": "tocar(le) a alguien",
+    "de": "an der Reihe sein",
+    "topic": "alltag"
+  },
+  {
+    "es": "demasiado/-a",
+    "de": "zu viel(e)",
+    "topic": "alltag"
+  },
+  {
+    "es": "demasiado",
+    "de": "zu sehr",
+    "topic": "alltag"
+  },
+  {
+    "es": "la tarea",
+    "de": "die Aufgabe",
+    "topic": "haushalt"
+  },
+  {
+    "es": "el hogar",
+    "de": "der Haushalt",
+    "topic": "haushalt"
+  },
+  {
+    "es": "estar satisfecho/-a",
+    "de": "zufrieden sein",
+    "topic": "alltag"
+  },
+  {
+    "es": "evitar algo",
+    "de": "etwas vermeiden",
+    "topic": "alltag"
+  },
+  {
+    "es": "la aspiradora",
+    "de": "der Staubsauger",
+    "topic": "haushalt"
+  },
+  {
+    "es": "estar roto/-a",
+    "de": "kaputt sein",
+    "topic": "alltag"
+  },
+  {
+    "es": "publicado/-a",
+    "de": "veröffentlicht",
+    "topic": "medien"
+  },
+  {
+    "es": "estar de buen/mal humor",
+    "de": "gute/schlechte Laune haben",
+    "topic": "alltag"
+  },
+  {
+    "es": "el humor",
+    "de": "die Laune; der Humor",
+    "topic": "alltag"
+  },
+  {
+    "es": "volar",
+    "de": "fliegen",
+    "topic": "reise"
+  },
+  {
+    "es": "hacia",
+    "de": "in Richtung; nach",
+    "topic": "reise"
+  },
+  {
+    "es": "caerse",
+    "de": "hinfallen",
+    "topic": "alltag"
+  },
+  {
+    "es": "el crac",
+    "de": "der Knack",
+    "topic": "alltag"
+  },
+  {
+    "es": "quedarse paralizado/-a",
+    "de": "erstarren",
+    "topic": "alltag"
+  },
+  {
+    "es": "quedarse",
+    "de": "bleiben",
+    "topic": "alltag"
+  },
+  {
+    "es": "en resumen",
+    "de": "kurz gesagt",
+    "topic": "alltag"
+  },
+  {
+    "es": "el resumen",
+    "de": "die Zusammenfassung",
+    "topic": "medien"
+  },
+  {
+    "es": "la pantalla",
+    "de": "der Bildschirm",
+    "topic": "medien"
+  },
+  {
+    "es": "la mayoría",
+    "de": "die Mehrheit",
+    "topic": "alltag"
+  },
+  {
+    "es": "para colmo",
+    "de": "zu allem Überfluss",
+    "topic": "alltag"
+  },
+  {
+    "es": "la mala suerte",
+    "de": "das Pech",
+    "topic": "alltag"
+  },
+  {
+    "es": "la suerte",
+    "de": "das Glück",
+    "topic": "alltag"
+  },
+  {
+    "es": "explicar algo a alguien",
+    "de": "jemandem etwas erklären",
+    "topic": "alltag"
+  },
+  {
+    "es": "el consejo",
+    "de": "der Rat",
+    "topic": "alltag"
+  },
+  {
+    "es": "la cara",
+    "de": "das Gesicht",
+    "topic": "alltag"
+  },
+  {
+    "es": "triste",
+    "de": "traurig",
+    "topic": "alltag"
+  },
+  {
+    "es": "el papá",
+    "de": "der Papa",
+    "topic": "alltag"
+  },
+  {
+    "es": "el accidente",
+    "de": "der Unfall",
+    "topic": "alltag"
+  },
+  {
+    "es": "romperse",
+    "de": "zerbrechen; kaputtgehen",
+    "topic": "alltag"
+  },
+  {
+    "es": "a propósito",
+    "de": "mit Absicht",
+    "topic": "alltag"
+  },
+  {
+    "es": "el/la niño/-a",
+    "de": "das Kind",
+    "topic": "alltag"
+  },
+  {
+    "es": "exacto/-a",
+    "de": "exakt; richtig",
+    "topic": "alltag"
+  },
+  {
+    "es": "la culpa",
+    "de": "die Schuld",
+    "topic": "alltag"
+  },
+  {
+    "es": "suficiente",
+    "de": "genug; ausreichend",
+    "topic": "alltag"
+  },
+  {
+    "es": "estar corto/-a de dinero",
+    "de": "knapp bei Kasse sein",
+    "topic": "alltag"
+  },
+  {
+    "es": "responsable",
+    "de": "verantwortlich; verantwortungsvoll",
+    "topic": "alltag"
+  },
+  {
+    "es": "¡Ni soñarlo!",
+    "de": "Denk nicht mal dran!",
+    "topic": "alltag"
+  },
+  {
+    "es": "romper algo",
+    "de": "etwas kaputt machen; zerbrechen",
+    "topic": "alltag"
+  },
+  {
+    "es": "la hucha",
+    "de": "die Spardose",
+    "topic": "alltag"
+  },
+  {
+    "es": "el/la adolescente",
+    "de": "der/die Jugendliche",
+    "topic": "alltag"
+  },
+  {
+    "es": "algún/alguna",
+    "de": "irgendein/e",
+    "topic": "alltag"
+  },
+  {
+    "es": "el libro",
+    "de": "das Buch",
+    "topic": "medien"
+  },
+  {
+    "es": "alguno/-a",
+    "de": "einige; irgendeine/r",
+    "topic": "alltag"
+  },
+  {
+    "es": "ser lo mío",
+    "de": "mein Ding sein",
+    "topic": "alltag"
+  },
+  {
+    "es": "llamar",
+    "de": "anrufen; nennen",
+    "topic": "alltag"
+  },
+  {
+    "es": "el tebeo",
+    "de": "der Comic",
+    "topic": "medien"
+  },
+  {
+    "es": "a escondidas",
+    "de": "heimlich",
+    "topic": "alltag"
+  },
+  {
+    "es": "la literatura",
+    "de": "die Literatur",
+    "topic": "medien"
+  },
+  {
+    "es": "serio/-a",
+    "de": "ernst",
+    "topic": "alltag"
+  },
+  {
+    "es": "la novela",
+    "de": "der Roman",
+    "topic": "medien"
+  },
+  {
+    "es": "regalar algo a alguien",
+    "de": "jemandem etwas schenken",
+    "topic": "alltag"
+  },
+  {
+    "es": "los Reyes Magos",
+    "de": "die Heiligen Drei Könige",
+    "topic": "stadt"
+  },
+  {
+    "es": "la serie",
+    "de": "die Serie",
+    "topic": "medien"
+  },
+  {
+    "es": "el evento",
+    "de": "das Ereignis",
+    "topic": "alltag"
+  },
+  {
+    "es": "familiar",
+    "de": "familiär; Familien-",
+    "topic": "alltag"
+  },
+  {
+    "es": "perderse algo",
+    "de": "etwas verpassen",
+    "topic": "medien"
+  },
+  {
+    "es": "ni un/-a solo/-a",
+    "de": "nicht ein/e einzige/r",
+    "topic": "alltag"
+  },
+  {
+    "es": "el episodio",
+    "de": "die Folge (Fernsehserie)",
+    "topic": "medien"
+  },
+  {
+    "es": "la telenovela",
+    "de": "die Seifenoper",
+    "topic": "medien"
+  },
+  {
+    "es": "el amor",
+    "de": "die Liebe",
+    "topic": "medien"
+  },
+  {
+    "es": "la comedia",
+    "de": "die Komödie",
+    "topic": "medien"
+  },
+  {
+    "es": "Allí abajo",
+    "de": "spanische Fernsehserie",
+    "topic": "medien"
+  },
+  {
+    "es": "el actor / la actriz",
+    "de": "der Schauspieler / die Schauspielerin",
+    "topic": "medien"
+  },
+  {
+    "es": "recoger la ropa sucia",
+    "de": "die schmutzige Wäsche einsammeln",
+    "topic": "haushalt"
+  },
+  {
+    "es": "sacar la basura",
+    "de": "den Müll rausbringen",
+    "topic": "haushalt"
+  },
+  {
+    "es": "limpiar el baño",
+    "de": "das Bad putzen",
+    "topic": "haushalt"
+  },
+  {
+    "es": "ordenar la habitación",
+    "de": "das Zimmer aufräumen",
+    "topic": "haushalt"
+  },
+  {
+    "es": "recoger el lavavajillas",
+    "de": "die Spülmaschine ausräumen",
+    "topic": "haushalt"
+  },
+  {
+    "es": "pasar la aspiradora",
+    "de": "staubsaugen",
+    "topic": "haushalt"
+  },
+  {
+    "es": "hacer la compra",
+    "de": "einkaufen",
+    "topic": "haushalt"
+  },
+  {
+    "es": "lavar los platos",
+    "de": "das Geschirr spülen",
+    "topic": "haushalt"
+  },
+  {
+    "es": "las tareas del hogar",
+    "de": "die Hausarbeiten",
+    "topic": "haushalt"
+  },
+  {
+    "es": "¡No puede ser!",
+    "de": "Das kann nicht sein!",
+    "topic": "alltag"
+  },
+  {
+    "es": "¡No es justo!",
+    "de": "Das ist nicht fair!",
+    "topic": "alltag"
+  },
+  {
+    "es": "¡No es cierto!",
+    "de": "Das stimmt nicht!",
+    "topic": "alltag"
+  },
+  {
+    "es": "No fue mi culpa.",
+    "de": "Es war nicht meine Schuld.",
+    "topic": "alltag"
+  },
+  {
+    "es": "Lo siento.",
+    "de": "Es tut mir leid.",
+    "topic": "alltag"
+  },
+  {
+    "es": "¿de acuerdo?",
+    "de": "einverstanden?",
+    "topic": "alltag"
+  },
+  {
+    "es": "Tenéis razón.",
+    "de": "Ihr habt recht.",
+    "topic": "alltag"
+  },
+  {
+    "es": "Seguro que vamos a encontrar una solución.",
+    "de": "Wir werden sicher eine Lösung finden.",
+    "topic": "alltag"
+  },
+  {
+    "es": "el rock",
+    "de": "Rockmusik",
+    "topic": "medien"
+  },
+  {
+    "es": "los cómics",
+    "de": "Comics",
+    "topic": "medien"
+  },
+  {
+    "es": "las series",
+    "de": "Serien",
+    "topic": "medien"
+  },
+  {
+    "es": "los libros",
+    "de": "Bücher",
+    "topic": "medien"
+  },
+  {
+    "es": "el hip-hop",
+    "de": "Hip-Hop",
+    "topic": "medien"
+  }
+]

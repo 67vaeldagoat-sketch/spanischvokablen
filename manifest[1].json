@@ -1,0 +1,10 @@
+{
+  "name": "Spanish Quest",
+  "short_name": "Spanish Quest",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#09111f",
+  "theme_color": "#0b1220",
+  "description": "Dein persönliches Spanisch-Vokabelspiel",
+  "icons": []
+}
